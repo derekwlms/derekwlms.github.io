@@ -1,473 +1,504 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Derek Williams - Resume">
+  <meta name="description" content="Derek Williams - Portfolio & Resume">
   <meta name="author" content="Derek Williams">
 
   <title>Derek Williams</title>
-  <!-- Error page -->
 
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
   <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css">
   <link href="styles.css" rel="stylesheet">
-
 </head>
 
 <body id="page-top">
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top">
-      <span class="d-block d-lg-none">Derek Williams</span>
-      <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="derek.jpg" alt="">
-      </span>
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">About</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-        </li>
-        <!--
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#awards">Awards</a>
-        </li>
-        -->
-      </ul>
+  <!-- Glassmorphism Sticky Header -->
+  <header class="header">
+    <div class="container nav">
+      <a class="nav-brand js-scroll-trigger" href="#page-top">Derek Williams</a>
+      
+      <div class="nav-links-wrapper">
+        <ul class="nav-links" id="nav-menu">
+          <li><a class="nav-link js-scroll-trigger active" href="#about">About</a></li>
+          <li><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+          <li><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
+          <li><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+          <!-- Dark/Light Theme Toggle -->
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+            <i class="fas fa-moon"></i>
+          </button>
+          <!-- Mobile Menu Hamburger -->
+          <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Toggle Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
     </div>
-  </nav>
+  </header>
 
-  <div class="container-fluid p-0">
+  <main class="container">
 
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
-      <div class="w-100">
-        <h1 class="mb-0">
-          <span class="text-primary">Derek</span> Williams
-        </h1>
-        <div class="subheading mb-5">
-          Software Architect · Full Stack Developer <br />
-          <!-- info  &#64; derekwilliams.us -->
+    <!-- About Section with Day/Night Shifting Forest Banner -->
+    <section class="section hero" id="about">
+      <div class="hero-content">
+        
+        <!-- Beautiful Layered SVG Forest Artwork Banner -->
+        <div class="forest-wrapper">
+          <svg class="forest-svg" viewBox="0 0 800 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <!-- Reusable Sky Gradient -->
+              <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" class="sky-grad-start" />
+                <stop offset="100%" class="sky-grad-end" />
+              </linearGradient>
+              
+              <!-- Reusable Pine Tree Model -->
+              <g id="pine">
+                <rect class="trunk" x="-3" y="0" width="6" height="15" />
+                <polygon points="0,-35 -14,-17 14,-17" />
+                <polygon points="0,-22 -18,-2 18,-2" />
+                <polygon points="0,-7 -22,12 22,12" />
+              </g>
+            </defs>
+            
+            <!-- Sky Background -->
+            <rect class="sky-bg" width="800" height="240" />
+            
+            <!-- Stars (Twinkle only in Dark Mode) -->
+            <circle cx="80" cy="50" r="1" class="forest-star star-1" />
+            <circle cx="150" cy="30" r="1.5" class="forest-star star-2" />
+            <circle cx="280" cy="70" r="1" class="forest-star star-3" />
+            <circle cx="350" cy="40" r="1.2" class="forest-star star-4" />
+            <circle cx="480" cy="65" r="1.5" class="forest-star star-2" />
+            <circle cx="550" cy="35" r="1" class="forest-star star-1" />
+            <circle cx="680" cy="80" r="1.3" class="forest-star star-3" />
+            <circle cx="740" cy="45" r="1" class="forest-star star-4" />
+            
+            <!-- Celestial Body (Sun in Light, Moon in Dark) -->
+            <circle class="celestial" cx="620" cy="70" r="24" />
+            
+            <!-- Background Mountains -->
+            <path class="mountain-back" d="M0 240 L0 140 L120 90 L240 150 L380 75 L520 160 L680 85 L800 155 L800 240 Z" />
+            
+            <!-- Foreground Mountains -->
+            <path class="mountain-front" d="M0 240 L0 180 L180 130 L320 190 L480 120 L640 185 L800 140 L800 240 Z" />
+            
+            <!-- Distant Forest Layer (Back) -->
+            <g class="forest-distant">
+              <use href="#pine" x="40" y="215" transform="scale(0.8)" />
+              <use href="#pine" x="110" y="210" transform="scale(0.9)" />
+              <use href="#pine" x="170" y="215" transform="scale(0.85)" />
+              <use href="#pine" x="250" y="220" transform="scale(0.75)" />
+              <use href="#pine" x="310" y="210" transform="scale(0.9)" />
+              <use href="#pine" x="380" y="215" transform="scale(0.85)" />
+              <use href="#pine" x="460" y="220" transform="scale(0.8)" />
+              <use href="#pine" x="520" y="212" transform="scale(0.95)" />
+              <use href="#pine" x="590" y="218" transform="scale(0.8)" />
+              <use href="#pine" x="660" y="210" transform="scale(0.9)" />
+              <use href="#pine" x="720" y="215" transform="scale(0.85)" />
+            </g>
+            
+            <!-- Mid-ground Forest Layer (Middle) -->
+            <g class="forest-mid">
+              <use href="#pine" x="75" y="222" transform="scale(1.1)" />
+              <use href="#pine" x="145" y="220" transform="scale(1.0)" />
+              <use href="#pine" x="215" y="225" transform="scale(1.15)" />
+              <use href="#pine" x="285" y="222" transform="scale(1.05)" />
+              <use href="#pine" x="355" y="220" transform="scale(1.1)" />
+              <use href="#pine" x="425" y="226" transform="scale(0.95)" />
+              <use href="#pine" x="495" y="221" transform="scale(1.15)" />
+              <use href="#pine" x="565" y="224" transform="scale(1.05)" />
+              <use href="#pine" x="635" y="220" transform="scale(1.1)" />
+              <use href="#pine" x="705" y="223" transform="scale(1.05)" />
+            </g>
+            
+            <!-- Foreground Forest Layer (Front) -->
+            <g class="forest-fore">
+              <use href="#pine" x="20" y="235" transform="scale(1.4)" />
+              <use href="#pine" x="105" y="232" transform="scale(1.3)" />
+              <use href="#pine" x="185" y="236" transform="scale(1.45)" />
+              <use href="#pine" x="260" y="234" transform="scale(1.35)" />
+              <use href="#pine" x="330" y="230" transform="scale(1.4)" />
+              <use href="#pine" x="405" y="237" transform="scale(1.25)" />
+              <use href="#pine" x="475" y="232" transform="scale(1.45)" />
+              <use href="#pine" x="545" y="235" transform="scale(1.35)" />
+              <use href="#pine" x="615" y="231" transform="scale(1.4)" />
+              <use href="#pine" x="685" y="234" transform="scale(1.35)" />
+              <use href="#pine" x="765" y="237" transform="scale(1.5)" />
+            </g>
+            
+            <!-- Soil Ground Cap -->
+            <path d="M0 236 Q200 232 400 235 T800 233 L800 240 L0 240 Z" class="forest-fore" />
+          </svg>
         </div>
-        <p class="lead mb-5">
-            A principal engineer, full-stack developer, software architect, and engineering team leader. <br />
-            A starter, creator, learner, and mentor with deep experience building mission-critical software systems.
+
+        <h1 class="hero-name"><span class="text-gradient">Derek</span> Williams</h1>
+        <div class="hero-subheading">Software Architect · Full Stack Developer</div>
+        <p class="hero-desc">
+          A principal engineer, full-stack developer, software architect, and engineering team leader. <br />
+          A starter, creator, learner, and mentor with deep experience building mission-critical software systems.
+        </p>
+        <ul class="social-list">
+          <li>
+            <a href="https://www.linkedin.com/in/derekwlms/" class="social-link" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </li>
+          <li>
+            <a href="http://writestreams.com" class="social-link" title="Blog">
+              <i class="fab fa-blogger"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/derekwlmscfa" class="social-link" title="GitHub CFA">
+              <i class="fab fa-github"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/derekwlms" class="social-link" title="GitHub Alt">
+              <i class="fab fa-github-alt"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://bitbucket.org/derekwlms/" class="social-link" title="Bitbucket">
+              <i class="fab fa-bitbucket"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.flickr.com/photos/derekwlms/albums" class="social-link" title="Flickr">
+              <i class="fab fa-flickr"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/derekwlms/" class="social-link" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/derek.williams.716" class="social-link" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.athlinks.com/athletes/61638177" class="social-link" title="Athlinks">
+              <i class="fas fa-fire"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="hero-img-wrapper">
+        <div class="hero-img-container">
+          <img class="hero-img" src="derek.jpg" alt="Derek Williams Profile">
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-container">
+        
+        <!-- Server Side Skills -->
+        <div class="skills-category">
+          <h3 class="skills-category-title">
+            <i class="fas fa-server"></i> Languages, Frameworks &amp; Tools (Back-End)
+          </h3>
+          <div class="skills-grid">
+            <span class="skill-tag" title="Java and Kotlin"><i class="fab fa-java"></i> Java / Kotlin</span>
+            <span class="skill-tag" title="Python"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-tag" title="Spring and Quarkus frameworks"><i class="fas fa-leaf"></i> Spring &amp; Quarkus</span>
+            <span class="skill-tag" title="Docker and Kubernetes"><i class="fa-brands fa-docker"></i> Docker &amp; Kubernetes</span>
+            <span class="skill-tag" title="AWS, GCP, and Cloud Foundry"><i class="fas fa-cloud"></i> AWS / GCP / Cloud Foundry</span>
+            <span class="skill-tag" title="Smalltalk"><i class="fab fa-fly"></i> Smalltalk</span>
+            <span class="skill-tag" title="REST and SOAP services"><i class="fas fa-network-wired"></i> REST &amp; SOAP APIs</span>
+            <span class="skill-tag" title="DB2, SQLServer, MySQL, GemFire"><i class="fas fa-database"></i> SQL / NoSQL Databases</span>
+            <span class="skill-tag" title="git, GitLab, and BitBucket"><i class="fab fa-git"></i> Git / GitLab / Bitbucket</span>
+            <span class="skill-tag" title="maven"><i class="fas fa-feather-alt"></i> Maven</span>
+            <span class="skill-tag" title="Jenkins, GitHub Actions, TeamCity, Nexus, and OctopusDeploy"><i class="fab fa-jenkins"></i> CI/CD Pipelines</span>
+            <span class="skill-tag" title="JIRA and VersionOne"><i class="fab fa-jira"></i> Jira &amp; VersionOne</span>
+          </div>
+        </div>
+
+        <!-- Client Side Skills -->
+        <div class="skills-category">
+          <h3 class="skills-category-title">
+            <i class="fas fa-laptop-code"></i> Client-Side technologies
+          </h3>
+          <div class="skills-grid">
+            <span class="skill-tag" title="HTML5"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-tag" title="CSS3 and Bootstrap"><i class="fab fa-css3-alt"></i> CSS3 &amp; Bootstrap</span>
+            <span class="skill-tag" title="JavaScript and TypeScript"><i class="fab fa-js-square"></i> JavaScript / TypeScript</span>
+            <span class="skill-tag" title="Angular"><i class="fab fa-angular"></i> Angular</span>
+            <span class="skill-tag" title="Vue.js"><i class="fab fa-vuejs"></i> Vue.js</span>
+            <span class="skill-tag" title="Node.js"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="skill-tag" title="Sass"><i class="fab fa-sass"></i> Sass</span>
+            <span class="skill-tag" title="Grunt"><i class="fab fa-grunt"></i> Grunt</span>
+            <span class="skill-tag" title="npm"><i class="fab fa-npm"></i> npm</span>
+            <span class="skill-tag" title="yarn"><i class="fab fa-yarn"></i> yarn</span>
+          </div>
+        </div>
+
+        <!-- Specializations -->
+        <div class="skills-category">
+          <h3 class="skills-category-title">
+            <i class="fas fa-star"></i> Current Specializations
+          </h3>
+          <ul class="spec-list">
+            <li class="spec-item">Large, cloud-native systems with Java, Spring, Quarkus, Kubernetes, AWS, and GCP</li>
+            <li class="spec-item">Single-page responsive (Angular, Bootstrap) and native mobile apps (Android, iOS)</li>
+            <li class="spec-item">Test-driven development and automation with JUnit, Cucumber, Jasmine, Gatling, and K6</li>
+            <li class="spec-item">DevOps, continuous integration and deployment with GitHub Actions, Jenkins, TeamCity, Artifactory, and Nexus</li>
+            <li class="spec-item">High-volume/performance design, analysis, and tuning</li>
+            <li class="spec-item">Agile and Scrum with JIRA and VersionOne</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+
+        <!-- Job 1 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Principal Software Engineer</h3>
+              <div class="exp-company"><a href="https://www.homedepot.com" target="_blank" rel="noopener">The Home Depot</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">February 2023 - Present</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Architecting, designing, and coding store selling and checkout solutions.
+            Deploying computer vision models and ML-based decision models.
+            Building Kubernetes services deployed at cloud (GCP/GKE) and edge (in store).
           </p>
-        <div class="social-icons">
-          <a href="https://www.linkedin.com/in/derekwlms/">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="http://writestreams.com">
-            <i class="fab fa-blogger"></i>
-          </a>
-          <a href="https://github.com/derekwlmscfa">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://github.com/derekwlms">
-            <i class="fab fa-github-alt"></i>
-          </a>
-          <a href="https://bitbucket.org/derekwlms/">
-            <i class="fab fa-bitbucket"></i>
-          </a>
-          <!--
-          <a href="https://twitter.com/derekwlms">
-            <i class="fab fa-twitter"></i>
-          </a>
-          -->
-          <a href="https://www.flickr.com/photos/derekwlms/albums">
-            <i class="fab fa-flickr"></i>
-          </a>
-          <a href="https://www.instagram.com/derekwlms/">
-            <i class="fab fa-instagram"></i>
-          </a>
-          <a href="https://www.facebook.com/derek.williams.716">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-          <a href="https://www.athlinks.com/athletes/61638177">
-            <i class="fas fa-fire"></i>
-          </a>
-        </div>
-      </div>
-    </section>
+        </article>
 
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="skills">
-      <div class="w-100">
-        <h2 class="mb-5">Skills</h2>
-
-        <div class="subheading mb-3">Programming Languages &amp; Tools</div>
-
-        <ul class="list-inline dev-icons server-side">
-          <li class="list-inline-item">
-            <span title="Java and Kotlin"><i class="fab fa-java"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Python"><i class="fab fa-python"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Spring and Quarkus frameworks"><i class="fas fa-leaf"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Docker and Kubernetes"><i class="fa-brands fa-docker"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="AWS, GCP, and Cloud Foundry"><i class="fas fa-cloud"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Smalltalk"><i class="fab fa-fly"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="REST and SOAP services"><i class="fas fa-server"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="DB2, SQLServer, MySQL, GemFire"><i class="fas fa-database"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="git, GitLab, and BitBucket"><i class="fab fa-git"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="maven"><i class="fas fa-feather-alt"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Jenkins, GitHub Actions, TeamCity, Nexus, and OctopusDeploy"><i class="fab fa-jenkins"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="JIRA and VersionOne"><i class="fab fa-jira"></i></span>
-          </li>
-        </ul>
-
-        <ul class="list-inline dev-icons client-side">
-          <li class="list-inline-item">
-            <span title="HTML5 - Single Page Applications"><i class="fab fa-html5"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="CSS3 and Bootstrap"><i class="fab fa-css3-alt"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="JavaScript and TypeScript"><i class="fab fa-js-square"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Angular (1.x and 7+)"><i class="fab fa-angular"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Vue.js"><i class="fab fa-vuejs"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Node.js"><i class="fab fa-node-js"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Sass"><i class="fab fa-sass"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="Grunt"><i class="fab fa-grunt"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="npm"><i class="fab fa-npm"></i></span>
-          </li>
-          <li class="list-inline-item">
-            <span title="yarn"><i class="fab fa-yarn"></i></span>
-          </li>
-        </ul>
-
-        <div class="subheading mb-3">Current Specializations</div>
-
-        <ul class="fa-ul mb-0">
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Large, cloud-native systems with Java, Spring, Quarkus, Kubernetes, AWS, and GCP
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Single-page responsive (Angular, Bootstrap) and native mobile apps (Android, iOS)
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Test-driven development and automation with JUnit, Cucumber, Jasmine, Gatling, and K6
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            DevOps, continuous integration and deployment with GitHub Actions, Jenkins, TeamCity, Artifactory, and Nexus
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            High-volume/performance design, analysis, and tuning
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Agile and Scrum with JIRA and VersionOne
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="experience">
-      <div class="w-100">
-        <h2 class="mb-5">Experience</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Principal Software Engineer</h3>
-            <div class="subheading"><a href="https://www.homedepot.com">The Home Depot</a></div>
-                <p>Architecting, designing, and coding store selling and checkout solutions.
-                  Deploying computer vision models and ML-based decision models.
-                  Building Kubernetes services deployed at cloud (GCP/GKE) and edge (in store).</ul>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">February 2023 - Present</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Principal Engineering Team Leader</h3>
-            <div class="subheading"><a href="https://www.chick-fil-a.com">Chick-fil-A</a></div>
-                <p>Led payments engineering teams with staff direct reports and contractors.
-                  Developed new strategies and designs for our digital and card-present payments.
-                  Developed Spring microservices and native app frameworks for our customer-facing mobile and web apps and delivery platforms.
-                  Extended our Kubernetes (AWS EKS) platform.</p>
-            </ul>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">April 2020 - February 2023</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Enterprise Architect</h3>
-            <div class="subheading"><a href="https://www.fiserv.com">Fiserv</a></div>
-                <p>Served as enterprise architect and lead developer for new product initiatives,
-                  cross-product integration, and technology standards.</p>
-            </ul>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">October 2014 - April 2020</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Senior Engineering Architect</h3>
-            <div class="subheading"><a href="https://www.fiserv.com">CheckFree</a>, <a href="https://www.fiserv.com">Fiserv</a></div>
-            <p>Created and integrated high-volume payment systems for ACH, image, and risk analysis.
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">April 2007 - October 2014</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Senior Software Engineer</h3>
-            <div class="subheading"><a href="http://www.softwareearnings.com/">Sofware Earnings</a></div>
-            <p>Enhanced new payment applications and performance-tuned them to maximize throughput.</p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">August 2006 - April 2007</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Software Engineer</h3>
-            <div class="subheading"><a href="https://www.ibm.com">IBM Tivoli</a></div>
-            <p>Developed telecommunication provisioning and performance analysis software.</p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">January 2006 - August 2006</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Senior Advisory Software Engineer</h3>
-            <div class="subheading"><a href="https://www.fiserv.com/about/brands/carreker.aspx?select=US">Carreker Corporation</a></div>
-            <p>Created high-volume payment, remittance, and exception processing systems with VisualAge, Visual Studio, and DB2.</p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">July 1996 - January 2006</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Founder and Lead Developer</h3>
-            <div class="subheading"><a href="http://www.paymenthorizons.com/">Payment Horizons</a></div>
-            <p>Founded this part-time research and contact venture which built leading-edge payment processing applications using C# and .NET.
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">July 2003 - March 2006</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Senior Software Engineer</h3>
-            <div class="subheading"><a href="https://www.mckesson.com/">HBO &amp; Company</a></div>
-            <p>Built healthcare applications using VisualWorks Smalltalk, C/C++, and Sybase.
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">August 1993 - July 1996</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-            <h3 class="mb-0">Software and Systems Engineer</h3>
-            <div class="subheading"><a href="https://www.northerntrust.com/">Hazlehurst & Associates</a></div>
-            <p>Developed and supported applications in C/C++ and DB2 for 401(k) processing.</p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">April 1993 - August 1993</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-2">
-          <div class="resume-content">
-              <h3 class="mb-0">Staff Programmer</h3>
-              <div class="subheading"><a href="https://www.ibm.com">IBM Financial Services Industries</a></div>
-              <p>Created and maintained system and application products for bank check/image processing.</p>
+        <!-- Job 2 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Principal Engineering Team Leader</h3>
+              <div class="exp-company"><a href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a></div>
             </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">January 1988 - April 1993</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
-      <div class="w-100">
-        <h2 class="mb-5">Education</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0"><a href="https://www.gatech.edu/">Georgia Tech</a></h3>
-            <div class="subheading">
-              B.S. with High Honors · Computer Science
+            <div>
+              <span class="exp-date-badge">April 2020 - February 2023</span>
             </div>
-            <div>Gamma Beta Phi · Briaerean Society · Cooperative Program</div>
           </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">1987</span>
+          <p class="exp-desc">
+            Led payments engineering teams with staff direct reports and contractors.
+            Developed new strategies and designs for our digital and card-present payments.
+            Developed Spring microservices and native app frameworks for our customer-facing mobile and web apps and delivery platforms.
+            Extended our Kubernetes (AWS EKS) platform.
+          </p>
+        </article>
+
+        <!-- Job 3 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Enterprise Architect</h3>
+              <div class="exp-company"><a href="https://www.fiserv.com" target="_blank" rel="noopener">Fiserv</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">October 2014 - April 2020</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Served as enterprise architect and lead developer for new product initiatives,
+            cross-product integration, and technology standards.
+          </p>
+        </article>
+
+        <!-- Job 4 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Senior Engineering Architect</h3>
+              <div class="exp-company"><a href="https://www.fiserv.com" target="_blank" rel="noopener">CheckFree</a>, <a href="https://www.fiserv.com" target="_blank" rel="noopener">Fiserv</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">April 2007 - October 2014</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Created and integrated high-volume payment systems for ACH, image, and risk analysis.
+          </p>
+        </article>
+
+        <!-- Job 5 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Senior Software Engineer</h3>
+              <div class="exp-company"><a href="http://www.softwareearnings.com/" target="_blank" rel="noopener">Software Earnings</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">August 2006 - April 2007</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Enhanced new payment applications and performance-tuned them to maximize throughput.
+          </p>
+        </article>
+
+        <!-- Job 6 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Software Engineer</h3>
+              <div class="exp-company"><a href="https://www.ibm.com" target="_blank" rel="noopener">IBM Tivoli</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">January 2006 - August 2006</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Developed telecommunication provisioning and performance analysis software.
+          </p>
+        </article>
+
+        <!-- Job 7 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Senior Advisory Software Engineer</h3>
+              <div class="exp-company"><a href="https://www.fiserv.com" target="_blank" rel="noopener">Carreker Corporation</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">July 1996 - January 2006</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Created high-volume payment, remittance, and exception processing systems with VisualAge, Visual Studio, and DB2.
+          </p>
+        </article>
+
+        <!-- Job 8 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Founder and Lead Developer</h3>
+              <div class="exp-company"><a href="http://www.paymenthorizons.com/" target="_blank" rel="noopener">Payment Horizons</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">July 2003 - March 2006</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Founded this part-time research and contact venture which built leading-edge payment processing applications using C# and .NET.
+          </p>
+        </article>
+
+        <!-- Job 9 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Senior Software Engineer</h3>
+              <div class="exp-company"><a href="https://www.mckesson.com/" target="_blank" rel="noopener">HBO &amp; Company</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">August 1993 - July 1996</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Built healthcare applications using VisualWorks Smalltalk, C/C++, and Sybase.
+          </p>
+        </article>
+
+        <!-- Job 10 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Software and Systems Engineer</h3>
+              <div class="exp-company">Hazlehurst &amp; Associates</div>
+            </div>
+            <div>
+              <span class="exp-date-badge">April 1993 - August 1993</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Developed and supported applications in C/C++ and DB2 for 401(k) processing.
+          </p>
+        </article>
+
+        <!-- Job 11 -->
+        <article class="experience-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Staff Programmer</h3>
+              <div class="exp-company"><a href="https://www.ibm.com" target="_blank" rel="noopener">IBM Financial Services Industries</a></div>
+            </div>
+            <div>
+              <span class="exp-date-badge">January 1988 - April 1993</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Created and maintained system and application products for bank check/image processing.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="education-grid">
+        
+        <div class="edu-card">
+          <h3 class="edu-school"><a href="https://www.gatech.edu/" target="_blank" rel="noopener">Georgia Tech</a></h3>
+          <div class="edu-degree">B.S. with High Honors · Computer Science</div>
+          <div class="edu-meta">
+            Gamma Beta Phi · Briaerean Society · Cooperative Program
+            <div class="edu-date">Class of 1987</div>
           </div>
         </div>
 
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <h3 class="mb-0"><a href="https://www.columbusstate.edu/">Columbus State University</a></h3>
-            <div class="subheading">
-              M.S. with Highest Honors · Applied Computer Science</div>
-            <div>Phi Kappa Phi</div>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2009</span>
+        <div class="edu-card">
+          <h3 class="edu-school"><a href="https://www.columbusstate.edu/" target="_blank" rel="noopener">Columbus State University</a></h3>
+          <div class="edu-degree">M.S. with Highest Honors · Applied Computer Science</div>
+          <div class="edu-meta">
+            Phi Kappa Phi
+            <div class="edu-date">Class of 2009</div>
           </div>
         </div>
 
       </div>
     </section>
 
-  <!--
-    <hr class="m-0">
+  </main>
 
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="interests">
-      <div class="w-100">
-        <h2 class="mb-5">Interests</h2>
-        <p>My passion is creating innovative new software systems, wisely adopting new technologies,
-          and helping others do the same.
-        </p>
-        <p>Outside work, I enjoy spending time with my six kids.
-          You can often find me with them, whether it's a college or high school soccer match,
-          music performance, coffee chat, or family dinner.
-        </p>
-        <p>
-          I enjoy running (10K preferred distance), hiking, reading, and good music (currently on a Baroque kick).
-          I worship at Sovereign Grace Woodstock.
-        </p>
-        <p>
-          I also love travelling, where work, ministry, and tourism has taken me to such fascinating places as
-          England, France, Germany, India, Bhutan, Nepal, Romania, Hungary, Austria, and most US states.
-        </p>
-        <p>
-          But most of all, I enjoy savoring the life stories and God-given gifts in everyone.
-          I'd love to learn of yours; so contact me using the links on the About page.
-        </p>
-      </div>
-    </section>
-  -->
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="current-year">2026</span> Derek Williams. All rights reserved.</p>
+    </div>
+  </footer>
 
-  <!----
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="awards">
-      <div class="w-100">
-        <h2 class="mb-5">Recent Awards &amp; Certifications</h2>
-        <ul class="fa-ul mb-0">
-          <li>
-            <i class="fa-li fa fa-trophy text-warning"></i>
-            Fiserv Software Development Excellence
-          </li>
-          <li>
-            <i class="fa-li fa fa-trophy text-warning"></i>
-            Fiserv FRMS No Boundaries
-          </li>
-          <li>
-            <i class="fa-li fa fa-trophy text-warning"></i>
-            Fiserv Living Proof - Various Levels
-          </li>
-          <li>
-            <i class="fa-li fa fa-certificate text-warning"></i>
-            NSA 4011 Information Assurance
-          </li>
-          <li>
-            <i class="fa-li fa fa-certificate text-warning"></i>
-            IBM DB2 Advanced Database Administration for Linux, Unix, and Windows
-          </li>
-          <li>
-            <i class="fa-li fa fa-certificate text-warning"></i>
-            NACHA Accredited ACH Professional (AAP)
-          </li>
-          <li>
-            <i class="fa-li fa fa-certificate text-warning"></i>
-             Certified Java Professional
-          </li>
-        </ul>
-      </div>
-    </section>
-
-  -->
-
-  </div>
-
+  <!-- Scroll To Top Button -->
+  <button id="scroll-top" class="scroll-top-btn" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZHMTZ8E2Z"></script>
@@ -477,11 +508,9 @@
     gtag('js', new Date());
     gtag('config', 'G-2ZHMTZ8E2Z');
   </script>
-  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+
+  <!-- Vanilla JS Interactions (No jQuery or Bootstrap JS!) -->
   <script src="scroll.js"></script>
 
 </body>
-
 </html>
