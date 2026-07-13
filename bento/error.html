@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Derek Williams - Page not found">
+  <meta name="author" content="Derek Williams">
+
+  <title>Derek Williams — Not Found</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <style>
+    .error-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .error-card {
+      text-align: center;
+      padding: 3.5rem 3rem;
+      max-width: 26rem;
+    }
+    .error-card .code {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 4.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .error-card h1 {
+      font-size: 1.25rem;
+      margin: 0.75rem 0 1.75rem;
+    }
+    .error-card a {
+      display: inline-block;
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.75rem 1.6rem;
+      border-radius: 999px;
+      transition: transform 0.2s ease;
+    }
+    .error-card a:hover {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="error-wrap">
+    <div class="card error-card">
+      <div class="code">404</div>
+      <h1>This tile isn't on the board.</h1>
+      <a href="./">Back home</a>
+    </div>
+  </div>
+</body>
+
+</html>

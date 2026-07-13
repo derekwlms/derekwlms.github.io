@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Derek Williams - Page not found">
+  <meta name="author" content="Derek Williams">
+
+  <title>Derek Williams — Not Found</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <style>
+    .error-wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .error-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 5rem;
+      color: var(--accent);
+    }
+    .error-wrap h1 {
+      color: var(--heading);
+      font-size: 1.6rem;
+      margin: 0.5rem 0 1.5rem;
+    }
+    .error-wrap a {
+      color: var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      border-radius: 0.35rem;
+      padding: 0.75rem 1.5rem;
+      transition: background-color 0.2s ease;
+    }
+    .error-wrap a:hover {
+      background-color: var(--accent-soft);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="error-wrap">
+    <div class="error-code">404</div>
+    <h1>That page seems to have wandered off.</h1>
+    <a href="./">Back home</a>
+  </div>
+</body>
+
+</html>

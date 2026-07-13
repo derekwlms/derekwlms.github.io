@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Derek Williams - Software Architect and Full Stack Developer">
+  <meta name="author" content="Derek Williams">
+
+  <title>Derek Williams</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css">
+  <link href="styles.css" rel="stylesheet">
+
+  <script>
+    // Set theme before first paint to avoid a flash of the wrong colors
+    (function () {
+      var forced = new URLSearchParams(location.search).get('theme');
+      var saved = localStorage.getItem('theme');
+      var theme = forced || saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+</head>
+
+<body id="page-top">
+
+  <header class="masthead" id="masthead">
+    <a class="wordmark" href="#page-top">Derek Williams</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+      <i class="fas fa-moon" aria-hidden="true"></i>
+      <i class="fas fa-sun" aria-hidden="true"></i>
+    </button>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main>
+
+    <section class="frontispiece" id="about">
+      <img class="portrait reveal" src="../derek.jpg" alt="Derek Williams" width="128" height="128">
+      <h1 class="reveal">Derek <em>Williams</em></h1>
+      <p class="tagline reveal">Software Architect &nbsp;·&nbsp; Full Stack Developer</p>
+      <div class="ornament reveal" aria-hidden="true">❧</div>
+      <p class="lead reveal">
+        A principal engineer, full-stack developer, software architect, and engineering team leader.
+        A starter, creator, learner, and mentor with deep experience building mission-critical software systems.
+      </p>
+      <ul class="social reveal" aria-label="Social links">
+        <li><a href="https://www.linkedin.com/in/derekwlms/" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        <li><a href="http://writestreams.com" title="Blog"><i class="fab fa-blogger"></i></a></li>
+        <li><a href="https://github.com/derekwlmscfa" title="GitHub"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://github.com/derekwlms" title="GitHub (personal)"><i class="fab fa-github-alt"></i></a></li>
+        <li><a href="https://bitbucket.org/derekwlms/" title="Bitbucket"><i class="fab fa-bitbucket"></i></a></li>
+        <li><a href="https://www.flickr.com/photos/derekwlms/albums" title="Flickr"><i class="fab fa-flickr"></i></a></li>
+        <li><a href="https://www.instagram.com/derekwlms/" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="https://www.facebook.com/derek.williams.716" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+        <li><a href="https://www.athlinks.com/athletes/61638177" title="Athlinks"><i class="fas fa-fire"></i></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter reveal" id="skills">
+      <h2><span class="chapter-no">I</span> Skills</h2>
+
+      <h3 class="rubric">Programming Languages &amp; Tools</h3>
+      <ul class="chips">
+        <li>Java &amp; Kotlin</li>
+        <li>Python</li>
+        <li>Spring &amp; Quarkus</li>
+        <li>Docker &amp; Kubernetes</li>
+        <li>AWS, GCP &amp; Cloud Foundry</li>
+        <li>Google Cloud &amp; GKE</li>
+        <li>AI agents &amp; tools</li>
+        <li>Smalltalk</li>
+        <li>REST &amp; SOAP services</li>
+        <li>DB2, SQLServer, MySQL, GemFire</li>
+        <li>git, GitLab &amp; BitBucket</li>
+        <li>Maven</li>
+        <li>Jenkins, GitHub Actions, TeamCity</li>
+        <li>JIRA &amp; VersionOne</li>
+      </ul>
+
+      <h3 class="rubric">Client Side</h3>
+      <ul class="chips">
+        <li>HTML5</li>
+        <li>CSS3 &amp; Bootstrap</li>
+        <li>JavaScript &amp; TypeScript</li>
+        <li>Angular</li>
+        <li>Vue.js</li>
+        <li>Node.js</li>
+        <li>Sass</li>
+        <li>Grunt</li>
+        <li>npm</li>
+        <li>yarn</li>
+      </ul>
+
+      <h3 class="rubric">Current Specializations</h3>
+      <ul class="index-list">
+        <li>Large, cloud-native systems with Java, Spring, Quarkus, Kubernetes, AWS, and GCP</li>
+        <li>Single-page responsive (Angular, Bootstrap) and native mobile apps (Android, iOS)</li>
+        <li>AI-assisted engineering with agents and tools (Claude Code, MCP, LLM APIs)</li>
+        <li>Test-driven development and automation with JUnit, Cucumber, Jasmine, Gatling, and K6</li>
+        <li>DevOps, continuous integration and deployment with GitHub Actions, Jenkins, TeamCity, Artifactory, and Nexus</li>
+        <li>High-volume/performance design, analysis, and tuning</li>
+        <li>Agile and Scrum with JIRA and VersionOne</li>
+      </ul>
+    </section>
+
+    <section class="chapter reveal" id="experience">
+      <h2><span class="chapter-no">II</span> Experience</h2>
+
+      <article class="entry">
+        <div class="entry-date">February 2023<br>— Present</div>
+        <div class="entry-body">
+          <h3>Principal Software Engineer</h3>
+          <p class="entry-org"><a href="https://www.homedepot.com" target="_blank" rel="noopener">The Home Depot</a></p>
+          <p>Architecting, designing, and coding store selling and checkout solutions.
+            Deploying computer vision models and ML-based decision models.
+            Building Kubernetes services deployed at cloud (GCP/GKE) and edge (in store).</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">April 2020<br>— February 2023</div>
+        <div class="entry-body">
+          <h3>Principal Engineering Team Leader</h3>
+          <p class="entry-org"><a href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a></p>
+          <p>Led payments engineering teams with staff direct reports and contractors.
+            Developed new strategies and designs for our digital and card-present payments.
+            Developed Spring microservices and native app frameworks for our customer-facing mobile and web apps and delivery platforms.
+            Extended our Kubernetes (AWS EKS) platform.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">October 2014<br>— April 2020</div>
+        <div class="entry-body">
+          <h3>Enterprise Architect</h3>
+          <p class="entry-org"><a href="https://www.fiserv.com" target="_blank" rel="noopener">Fiserv</a></p>
+          <p>Served as enterprise architect and lead developer for new product initiatives,
+            cross-product integration, and technology standards.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">April 2007<br>— October 2014</div>
+        <div class="entry-body">
+          <h3>Senior Engineering Architect</h3>
+          <p class="entry-org"><a href="https://www.fiserv.com" target="_blank" rel="noopener">CheckFree</a>, <a href="https://www.fiserv.com" target="_blank" rel="noopener">Fiserv</a></p>
+          <p>Created and integrated high-volume payment systems for ACH, image, and risk analysis.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">August 2006<br>— April 2007</div>
+        <div class="entry-body">
+          <h3>Senior Software Engineer</h3>
+          <p class="entry-org"><a href="http://www.softwareearnings.com/" target="_blank" rel="noopener">Software Earnings</a></p>
+          <p>Enhanced new payment applications and performance-tuned them to maximize throughput.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">January 2006<br>— August 2006</div>
+        <div class="entry-body">
+          <h3>Software Engineer</h3>
+          <p class="entry-org"><a href="https://www.ibm.com" target="_blank" rel="noopener">IBM Tivoli</a></p>
+          <p>Developed telecommunication provisioning and performance analysis software.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">July 1996<br>— January 2006</div>
+        <div class="entry-body">
+          <h3>Senior Advisory Software Engineer</h3>
+          <p class="entry-org"><a href="https://www.fiserv.com/about/brands/carreker.aspx?select=US" target="_blank" rel="noopener">Carreker Corporation</a></p>
+          <p>Created high-volume payment, remittance, and exception processing systems with VisualAge, Visual Studio, and DB2.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">July 2003<br>— March 2006</div>
+        <div class="entry-body">
+          <h3>Founder and Lead Developer</h3>
+          <p class="entry-org"><a href="http://www.paymenthorizons.com/" target="_blank" rel="noopener">Payment Horizons</a></p>
+          <p>Founded this part-time research and contact venture which built leading-edge payment processing applications using C# and .NET.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">August 1993<br>— July 1996</div>
+        <div class="entry-body">
+          <h3>Senior Software Engineer</h3>
+          <p class="entry-org"><a href="https://www.mckesson.com/" target="_blank" rel="noopener">HBO &amp; Company</a></p>
+          <p>Built healthcare applications using VisualWorks Smalltalk, C/C++, and Sybase.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">April 1993<br>— August 1993</div>
+        <div class="entry-body">
+          <h3>Software and Systems Engineer</h3>
+          <p class="entry-org"><a href="https://www.northerntrust.com/" target="_blank" rel="noopener">Hazlehurst &amp; Associates</a></p>
+          <p>Developed and supported applications in C/C++ and DB2 for 401(k) processing.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">January 1988<br>— April 1993</div>
+        <div class="entry-body">
+          <h3>Staff Programmer</h3>
+          <p class="entry-org"><a href="https://www.ibm.com" target="_blank" rel="noopener">IBM Financial Services Industries</a></p>
+          <p>Created and maintained system and application products for bank check/image processing.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="chapter reveal" id="education">
+      <h2><span class="chapter-no">III</span> Education</h2>
+
+      <article class="entry">
+        <div class="entry-date">1987</div>
+        <div class="entry-body">
+          <h3><a href="https://www.gatech.edu/" target="_blank" rel="noopener">Georgia Tech</a></h3>
+          <p class="entry-org">B.S. with High Honors · Computer Science</p>
+          <p>Gamma Beta Phi · Briaerean Society · Cooperative Program</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-date">2009</div>
+        <div class="entry-body">
+          <h3><a href="https://www.columbusstate.edu/" target="_blank" rel="noopener">Columbus State University</a></h3>
+          <p class="entry-org">M.S. with Highest Honors · Applied Computer Science</p>
+          <p>Phi Kappa Phi</p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="colophon">
+      <div class="ornament" aria-hidden="true">❦</div>
+      <p>Set in Fraunces &amp; Inter · Hand-built with plain HTML, CSS, and JavaScript</p>
+    </footer>
+
+  </main>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZHMTZ8E2Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2ZHMTZ8E2Z');
+  </script>
+  <script src="scroll.js"></script>
+
+</body>
+
+</html>

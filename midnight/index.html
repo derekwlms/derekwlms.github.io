@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Derek Williams - Software Architect and Full Stack Developer">
+  <meta name="author" content="Derek Williams">
+
+  <title>Derek Williams</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.0/css/all.css">
+  <link href="styles.css" rel="stylesheet">
+
+  <script>
+    // Set theme before first paint to avoid a flash of the wrong colors
+    (function () {
+      var forced = new URLSearchParams(location.search).get('theme');
+      var saved = localStorage.getItem('theme');
+      var theme = forced || saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+</head>
+
+<body id="page-top">
+
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+    <i class="fas fa-moon" aria-hidden="true"></i>
+    <i class="fas fa-sun" aria-hidden="true"></i>
+  </button>
+
+  <div class="layout">
+
+    <header class="sidebar">
+      <div class="sidebar-top">
+        <img class="portrait" src="../derek.jpg" alt="Derek Williams" width="88" height="88">
+        <h1><a href="#page-top">Derek <span class="accent">Williams</span></a></h1>
+        <h2 class="tagline">Software Architect · Full Stack Developer</h2>
+        <p class="pitch">
+          A principal engineer, full-stack developer, software architect, and engineering team leader.
+        </p>
+
+        <nav class="side-nav" aria-label="Sections">
+          <ul>
+            <li><a class="nav-link active" href="#about"><span class="nav-indicator"></span><span class="nav-text">About</span></a></li>
+            <li><a class="nav-link" href="#skills"><span class="nav-indicator"></span><span class="nav-text">Skills</span></a></li>
+            <li><a class="nav-link" href="#experience"><span class="nav-indicator"></span><span class="nav-text">Experience</span></a></li>
+            <li><a class="nav-link" href="#education"><span class="nav-indicator"></span><span class="nav-text">Education</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <ul class="social" aria-label="Social links">
+        <li><a href="https://www.linkedin.com/in/derekwlms/" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        <li><a href="http://writestreams.com" title="Blog"><i class="fab fa-blogger"></i></a></li>
+        <li><a href="https://github.com/derekwlmscfa" title="GitHub"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://github.com/derekwlms" title="GitHub (personal)"><i class="fab fa-github-alt"></i></a></li>
+        <li><a href="https://bitbucket.org/derekwlms/" title="Bitbucket"><i class="fab fa-bitbucket"></i></a></li>
+        <li><a href="https://www.flickr.com/photos/derekwlms/albums" title="Flickr"><i class="fab fa-flickr"></i></a></li>
+        <li><a href="https://www.instagram.com/derekwlms/" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="https://www.facebook.com/derek.williams.716" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+        <li><a href="https://www.athlinks.com/athletes/61638177" title="Athlinks"><i class="fas fa-fire"></i></a></li>
+      </ul>
+    </header>
+
+    <main>
+
+      <section id="about" class="reveal">
+        <h3 class="section-heading"><span class="section-number">01.</span> About</h3>
+        <p class="lead">
+          A principal engineer, full-stack developer, software architect, and engineering team leader.
+          A starter, creator, learner, and mentor with deep experience building mission-critical software systems.
+        </p>
+      </section>
+
+      <section id="skills" class="reveal">
+        <h3 class="section-heading"><span class="section-number">02.</span> Skills</h3>
+
+        <h4 class="group-heading">Programming Languages &amp; Tools</h4>
+        <ul class="tags">
+          <li><i class="fab fa-java"></i> Java &amp; Kotlin</li>
+          <li><i class="fab fa-python"></i> Python</li>
+          <li><i class="fas fa-leaf"></i> Spring &amp; Quarkus</li>
+          <li><i class="fa-brands fa-docker"></i> Docker &amp; Kubernetes</li>
+          <li><i class="fas fa-cloud"></i> AWS, GCP &amp; Cloud Foundry</li>
+          <li><i class="fab fa-google"></i> Google Cloud &amp; GKE</li>
+          <li><i class="fas fa-robot"></i> AI agents &amp; tools</li>
+          <li><i class="fab fa-fly"></i> Smalltalk</li>
+          <li><i class="fas fa-server"></i> REST &amp; SOAP services</li>
+          <li><i class="fas fa-database"></i> DB2, SQLServer, MySQL, GemFire</li>
+          <li><i class="fab fa-git"></i> git, GitLab &amp; BitBucket</li>
+          <li><i class="fas fa-feather-alt"></i> Maven</li>
+          <li><i class="fab fa-jenkins"></i> Jenkins, GitHub Actions, TeamCity</li>
+          <li><i class="fab fa-jira"></i> JIRA &amp; VersionOne</li>
+        </ul>
+
+        <h4 class="group-heading">Client Side</h4>
+        <ul class="tags">
+          <li><i class="fab fa-html5"></i> HTML5</li>
+          <li><i class="fab fa-css3-alt"></i> CSS3 &amp; Bootstrap</li>
+          <li><i class="fab fa-js-square"></i> JavaScript &amp; TypeScript</li>
+          <li><i class="fab fa-angular"></i> Angular</li>
+          <li><i class="fab fa-vuejs"></i> Vue.js</li>
+          <li><i class="fab fa-node-js"></i> Node.js</li>
+          <li><i class="fab fa-sass"></i> Sass</li>
+          <li><i class="fab fa-grunt"></i> Grunt</li>
+          <li><i class="fab fa-npm"></i> npm</li>
+          <li><i class="fab fa-yarn"></i> yarn</li>
+        </ul>
+
+        <h4 class="group-heading">Current Specializations</h4>
+        <ul class="checklist">
+          <li>Large, cloud-native systems with Java, Spring, Quarkus, Kubernetes, AWS, and GCP</li>
+          <li>Single-page responsive (Angular, Bootstrap) and native mobile apps (Android, iOS)</li>
+          <li>AI-assisted engineering with agents and tools (Claude Code, MCP, LLM APIs)</li>
+          <li>Test-driven development and automation with JUnit, Cucumber, Jasmine, Gatling, and K6</li>
+          <li>DevOps, continuous integration and deployment with GitHub Actions, Jenkins, TeamCity, Artifactory, and Nexus</li>
+          <li>High-volume/performance design, analysis, and tuning</li>
+          <li>Agile and Scrum with JIRA and VersionOne</li>
+        </ul>
+      </section>
+
+      <section id="experience" class="reveal">
+        <h3 class="section-heading"><span class="section-number">03.</span> Experience</h3>
+
+        <ol class="job-list">
+          <li class="job">
+            <div class="job-date">Feb 2023 — Present</div>
+            <div class="job-body">
+              <h4>Principal Software Engineer · <a href="https://www.homedepot.com" target="_blank" rel="noopener">The Home Depot</a></h4>
+              <p>Architecting, designing, and coding store selling and checkout solutions.
+                Deploying computer vision models and ML-based decision models.
+                Building Kubernetes services deployed at cloud (GCP/GKE) and edge (in store).</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Apr 2020 — Feb 2023</div>
+            <div class="job-body">
+              <h4>Principal Engineering Team Leader · <a href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a></h4>
+              <p>Led payments engineering teams with staff direct reports and contractors.
+                Developed new strategies and designs for our digital and card-present payments.
+                Developed Spring microservices and native app frameworks for our customer-facing mobile and web apps and delivery platforms.
+                Extended our Kubernetes (AWS EKS) platform.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Oct 2014 — Apr 2020</div>
+            <div class="job-body">
+              <h4>Enterprise Architect · <a href="https://www.fiserv.com" target="_blank" rel="noopener">Fiserv</a></h4>
+              <p>Served as enterprise architect and lead developer for new product initiatives,
+                cross-product integration, and technology standards.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Apr 2007 — Oct 2014</div>
+            <div class="job-body">
+              <h4>Senior Engineering Architect · <a href="https://www.fiserv.com" target="_blank" rel="noopener">CheckFree, Fiserv</a></h4>
+              <p>Created and integrated high-volume payment systems for ACH, image, and risk analysis.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Aug 2006 — Apr 2007</div>
+            <div class="job-body">
+              <h4>Senior Software Engineer · <a href="http://www.softwareearnings.com/" target="_blank" rel="noopener">Software Earnings</a></h4>
+              <p>Enhanced new payment applications and performance-tuned them to maximize throughput.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Jan 2006 — Aug 2006</div>
+            <div class="job-body">
+              <h4>Software Engineer · <a href="https://www.ibm.com" target="_blank" rel="noopener">IBM Tivoli</a></h4>
+              <p>Developed telecommunication provisioning and performance analysis software.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Jul 1996 — Jan 2006</div>
+            <div class="job-body">
+              <h4>Senior Advisory Software Engineer · <a href="https://www.fiserv.com/about/brands/carreker.aspx?select=US" target="_blank" rel="noopener">Carreker Corporation</a></h4>
+              <p>Created high-volume payment, remittance, and exception processing systems with VisualAge, Visual Studio, and DB2.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Jul 2003 — Mar 2006</div>
+            <div class="job-body">
+              <h4>Founder and Lead Developer · <a href="http://www.paymenthorizons.com/" target="_blank" rel="noopener">Payment Horizons</a></h4>
+              <p>Founded this part-time research and contact venture which built leading-edge payment processing applications using C# and .NET.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Aug 1993 — Jul 1996</div>
+            <div class="job-body">
+              <h4>Senior Software Engineer · <a href="https://www.mckesson.com/" target="_blank" rel="noopener">HBO &amp; Company</a></h4>
+              <p>Built healthcare applications using VisualWorks Smalltalk, C/C++, and Sybase.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Apr 1993 — Aug 1993</div>
+            <div class="job-body">
+              <h4>Software and Systems Engineer · <a href="https://www.northerntrust.com/" target="_blank" rel="noopener">Hazlehurst &amp; Associates</a></h4>
+              <p>Developed and supported applications in C/C++ and DB2 for 401(k) processing.</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">Jan 1988 — Apr 1993</div>
+            <div class="job-body">
+              <h4>Staff Programmer · <a href="https://www.ibm.com" target="_blank" rel="noopener">IBM Financial Services Industries</a></h4>
+              <p>Created and maintained system and application products for bank check/image processing.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="education" class="reveal">
+        <h3 class="section-heading"><span class="section-number">04.</span> Education</h3>
+
+        <ol class="job-list">
+          <li class="job">
+            <div class="job-date">1987</div>
+            <div class="job-body">
+              <h4><a href="https://www.gatech.edu/" target="_blank" rel="noopener">Georgia Tech</a></h4>
+              <p class="edu-degree">B.S. with High Honors · Computer Science</p>
+              <p>Gamma Beta Phi · Briaerean Society · Cooperative Program</p>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-date">2009</div>
+            <div class="job-body">
+              <h4><a href="https://www.columbusstate.edu/" target="_blank" rel="noopener">Columbus State University</a></h4>
+              <p class="edu-degree">M.S. with Highest Honors · Applied Computer Science</p>
+              <p>Phi Kappa Phi</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <footer class="colophon">
+        <p>Hand-built with plain HTML, CSS, and JavaScript. No frameworks, no build step.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZHMTZ8E2Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2ZHMTZ8E2Z');
+  </script>
+  <script src="scroll.js"></script>
+
+</body>
+
+</html>
