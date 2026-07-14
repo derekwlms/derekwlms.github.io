@@ -178,7 +178,7 @@ h1, h2, h3 {
   position: relative;
   z-index: 1;
   padding: 5rem 1.5rem 3rem;
-  max-width: 52rem;
+  max-width: 56rem;
 }
 
 .portrait {
@@ -213,8 +213,8 @@ h1, h2, h3 {
 
 .hero-lead {
   margin: 1.5rem auto 0;
-  max-width: 40rem;
-  font-size: 1.06rem;
+  /* Fluid size so each sentence stays on one line until phone widths */
+  font-size: clamp(0.85rem, 1.88vw, 1.06rem);
   color: rgba(255, 255, 255, 0.88);
   text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
 }
@@ -290,6 +290,24 @@ h1, h2, h3 {
   background-color: var(--accent);
   opacity: 0.35;
   border-radius: 2px;
+}
+
+/* Prose sections (e.g. Interests) and award lists */
+.content-section > p {
+  max-width: 46rem;
+  margin-bottom: 1rem;
+}
+
+.award-list {
+  margin-left: 1.7rem;
+}
+
+.award-list li {
+  margin-bottom: 0.6rem;
+}
+
+.award-list .fa-li {
+  color: var(--accent);
 }
 
 /* Skills */
